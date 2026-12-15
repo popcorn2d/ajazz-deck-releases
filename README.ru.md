@@ -1,3 +1,5 @@
+[English](README.md) · **Русский** · [Srpski](README.sr.md) · [简体中文](README.zh-CN.md)
+
 <div align="center">
 
 # 🎛️ Ajazz Deck
@@ -14,7 +16,6 @@
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/popcorn2d)
 [![Boosty](https://img.shields.io/badge/Boosty-F15F2C?style=for-the-badge&logo=boosty&logoColor=white)](https://boosty.to/popcorn2d)
 
-[English](README.md) · **Русский** · [Srpski](README.sr.md) · [简体中文](README.zh-CN.md)
 
 ### [⬇️ Скачать](https://github.com/popcorn2d/ajazz-deck-releases/releases/latest)
 
@@ -27,7 +28,7 @@
 Фирменная программа AJAZZ умеет немного и выглядит из 2010-х. **Ajazz Deck** превращает AKP03E в маленькую живую панель: на кнопках кувыркаются 3D-кубики, плавают рыбки, горит камин, перелистываются ретро-часы, а нажатие на «микрофон» мьютит тебя в Discord. Без драйверов, весит пару мегабайт и тихо живёт в трее.
 
 <p align="center">
-  <img src="docs/hero.png" width="860" alt="Окно программы: дек нарисован как настоящий, справа настройки кнопки">
+  <img src="docs/ru/main.png" width="860" alt="Окно программы: дек нарисован как настоящий, справа настройки кнопки">
 </p>
 
 ## ✨ Возможности
@@ -44,6 +45,7 @@
 | 🫥 **Живёт в трее** | Крестик прячет окно, анимации продолжают идти, можно включить автозапуск |
 | 💬 **Discord за минуту** | Мастер из трёх шагов, никаких ключей вручную |
 | 🧩 **Свои плагины** | Подписчики уровня «Соавтор» предлагают плагины прямо из программы и получают ответ |
+| 🌍 **Интерфейс на английском, русском, сербском и китайском** | Язык берётся из системы и меняется в настройках |
 
 ## ✦ Бесплатно и Plus
 
@@ -59,6 +61,13 @@
 | Управление Discord | 🔒 | ✅ |
 | Счётчики Claude Code и Codex | 🔒 | ✅ |
 | Предложить свой плагин (уровень «Соавтор») | — | ✅ |
+
+## 📸 Скриншоты
+
+| | |
+|---|---|
+| <img src="docs/ru/settings.png" alt="Подписка Plus"> | <img src="docs/ru/plus.png" alt="Открыть всё"> |
+| <img src="docs/ru/discord.png" alt="Discord за три шага"> | <img src="docs/ru/ideas.png" alt="Предложить плагин"> |
 
 ## 📦 Скачать
 
@@ -82,7 +91,7 @@
 ## 🧩 Плагины
 
 <p align="center">
-  <img src="docs/gallery.png" width="860" alt="Галерея плагинов с поиском и категориями">
+  <img src="docs/ru/gallery.png" width="860" alt="Галерея плагинов с поиском и категориями">
 </p>
 
 |   |   |
@@ -103,6 +112,7 @@
 - [x] Подписка Plus через Boosty и Ko-fi
 - [x] Мастер подключения Discord
 - [x] Идеи плагинов из программы
+- [x] Интерфейс на английском, русском, сербском и китайском
 - [ ] Сборки для macOS в каждом релизе
 - [ ] Несколько страниц и профилей, кнопка переключения страниц
 - [ ] Громкость, микрофон и «Сейчас играет» на Windows

@@ -1,3 +1,5 @@
+[English](README.md) · [Русский](README.ru.md) · [Srpski](README.sr.md) · **简体中文**
+
 <div align="center">
 
 # 🎛️ Ajazz Deck
@@ -14,7 +16,6 @@
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/popcorn2d)
 [![Boosty](https://img.shields.io/badge/Boosty-F15F2C?style=for-the-badge&logo=boosty&logoColor=white)](https://boosty.to/popcorn2d)
 
-[English](README.md) · [Русский](README.ru.md) · [Srpski](README.sr.md) · **简体中文**
 
 ### [⬇️ 下载](https://github.com/popcorn2d/ajazz-deck-releases/releases/latest)
 
@@ -27,7 +28,7 @@
 AJAZZ 官方软件功能有限，界面也很陈旧。**Ajazz Deck** 让 AKP03E 变成一块会动的小面板：按键上有翻滚的 3D 骰子、游动的小鱼、燃烧的壁炉和翻页时钟，按一下“麦克风”键就能在 Discord 里静音。无需驱动，只有几 MB，安静地待在系统托盘里。
 
 <p align="center">
-  <img src="docs/hero.png" width="860" alt="程序窗口：按真实布局绘制的控制台，右侧是按键设置">
+  <img src="docs/zh/main.png" width="860" alt="程序窗口：按真实布局绘制的控制台，右侧是按键设置">
 </p>
 
 ## ✨ 功能
@@ -44,6 +45,7 @@ AJAZZ 官方软件功能有限，界面也很陈旧。**Ajazz Deck** 让 AKP03E 
 | 🫥 **托盘常驻** | 关闭窗口后继续在托盘运行，动画不停，可开机自启 |
 | 💬 **一分钟连接 Discord** | 三步向导，无需手动输入密钥 |
 | 🧩 **提议插件** | 最高档支持者可以直接在程序里提交插件点子并收到回复 |
+| 🌍 **支持英文、俄文、塞尔维亚文和中文界面** | 语言跟随系统，也可以在设置中切换 |
 
 ## ✦ 免费版与 Plus
 
@@ -59,6 +61,13 @@ AJAZZ 官方软件功能有限，界面也很陈旧。**Ajazz Deck** 让 AKP03E 
 | Discord 控制 | 🔒 | ✅ |
 | Claude Code 与 Codex 用量 | 🔒 | ✅ |
 | 提议自己的插件（最高档） | — | ✅ |
+
+## 📸 截图
+
+| | |
+|---|---|
+| <img src="docs/zh/settings.png" alt="Plus 订阅"> | <img src="docs/zh/plus.png" alt="解锁全部"> |
+| <img src="docs/zh/discord.png" alt="三步连接 Discord"> | <img src="docs/zh/ideas.png" alt="提议插件"> |
 
 ## 📦 下载
 
@@ -82,7 +91,7 @@ AJAZZ 官方软件功能有限，界面也很陈旧。**Ajazz Deck** 让 AKP03E 
 ## 🧩 插件
 
 <p align="center">
-  <img src="docs/gallery.png" width="860" alt="带搜索和分类的插件库">
+  <img src="docs/zh/gallery.png" width="860" alt="带搜索和分类的插件库">
 </p>
 
 |   |   |
@@ -103,6 +112,7 @@ AJAZZ 官方软件功能有限，界面也很陈旧。**Ajazz Deck** 让 AKP03E 
 - [x] 通过 Boosty 和 Ko-fi 订阅 Plus
 - [x] Discord 连接向导
 - [x] 在程序内提交插件点子
+- [x] 英文、俄文、塞尔维亚文和中文界面
 - [ ] 每个版本都提供 macOS 构建
 - [ ] 多页面与配置文件，以及翻页按键
 - [ ] Windows 上的音量、麦克风和正在播放

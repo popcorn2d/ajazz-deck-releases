@@ -1,3 +1,5 @@
+[English](README.md) · [Русский](README.ru.md) · **Srpski** · [简体中文](README.zh-CN.md)
+
 <div align="center">
 
 # 🎛️ Ajazz Deck
@@ -14,7 +16,6 @@
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/popcorn2d)
 [![Boosty](https://img.shields.io/badge/Boosty-F15F2C?style=for-the-badge&logo=boosty&logoColor=white)](https://boosty.to/popcorn2d)
 
-[English](README.md) · [Русский](README.ru.md) · **Srpski** · [简体中文](README.zh-CN.md)
 
 ### [⬇️ Preuzmi](https://github.com/popcorn2d/ajazz-deck-releases/releases/latest)
 
@@ -27,7 +28,7 @@
 Zvanični AJAZZ program ume malo i izgleda kao da je iz 2010. **Ajazz Deck** pretvara AKP03E u mali živi panel: na tasterima se kotrljaju 3D kockice, plivaju ribice, gori kamin, okreću se retro satovi, a taster „mikrofon” te utišava u Discordu. Bez drajvera, ima par megabajta i tiho živi u traci sistema.
 
 <p align="center">
-  <img src="docs/hero.png" width="860" alt="Prozor programa: dek nacrtan kao pravi, desno podešavanja tastera">
+  <img src="docs/sr/main.png" width="860" alt="Prozor programa: dek nacrtan kao pravi, desno podešavanja tastera">
 </p>
 
 ## ✨ Mogućnosti
@@ -44,6 +45,7 @@ Zvanični AJAZZ program ume malo i izgleda kao da je iz 2010. **Ajazz Deck** pre
 | 🫥 **Živi u traci sistema** | Zatvaranje sakriva prozor, animacije nastavljaju, može automatsko pokretanje |
 | 💬 **Discord za minut** | Čarobnjak u tri koraka, bez ručnog unosa ključeva |
 | 🧩 **Tvoji dodaci** | Pretplatnici najvišeg nivoa predlažu dodatke direktno iz programa i dobijaju odgovor |
+| 🌍 **Interfejs na engleskom, ruskom, srpskom i kineskom** | Jezik se uzima iz sistema i menja u podešavanjima |
 
 ## ✦ Besplatno i Plus
 
@@ -59,6 +61,13 @@ Program se preuzima besplatno. Deo mogućnosti otključava **Ajazz Deck Plus**, 
 | Upravljanje Discordom | 🔒 | ✅ |
 | Brojači za Claude Code i Codex | 🔒 | ✅ |
 | Predloži svoj dodatak (najviši nivo) | — | ✅ |
+
+## 📸 Snimci ekrana
+
+| | |
+|---|---|
+| <img src="docs/sr/settings.png" alt="Plus pretplata"> | <img src="docs/sr/plus.png" alt="Otključavanje"> |
+| <img src="docs/sr/discord.png" alt="Discord u tri koraka"> | <img src="docs/sr/ideas.png" alt="Predloži dodatak"> |
 
 ## 📦 Preuzimanje
 
@@ -82,7 +91,7 @@ Podržani su AJAZZ AKP03E (VID `0x0300`, PID `0x1002`) i AKP03E rev. 2 (PID `0x3
 ## 🧩 Dodaci
 
 <p align="center">
-  <img src="docs/gallery.png" width="860" alt="Galerija dodataka sa pretragom i kategorijama">
+  <img src="docs/sr/gallery.png" width="860" alt="Galerija dodataka sa pretragom i kategorijama">
 </p>
 
 |   |   |
@@ -103,6 +112,7 @@ Podržani su AJAZZ AKP03E (VID `0x0300`, PID `0x1002`) i AKP03E rev. 2 (PID `0x3
 - [x] Plus pretplata preko Boosty i Ko-fi
 - [x] Čarobnjak za povezivanje Discorda
 - [x] Ideje za dodatke iz programa
+- [x] Interfejs na engleskom, ruskom, srpskom i kineskom
 - [ ] macOS verzije u svakom izdanju
 - [ ] Više stranica i profila, taster za promenu stranice
 - [ ] Jačina zvuka, mikrofon i „Sada svira” na Windows-u

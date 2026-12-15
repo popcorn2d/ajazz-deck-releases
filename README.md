@@ -1,3 +1,5 @@
+**English** · [Русский](README.ru.md) · [Srpski](README.sr.md) · [简体中文](README.zh-CN.md)
+
 <div align="center">
 
 # 🎛️ Ajazz Deck
@@ -14,7 +16,6 @@
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/popcorn2d)
 [![Boosty](https://img.shields.io/badge/Boosty-F15F2C?style=for-the-badge&logo=boosty&logoColor=white)](https://boosty.to/popcorn2d)
 
-**English** · [Русский](README.ru.md) · [Srpski](README.sr.md) · [简体中文](README.zh-CN.md)
 
 ### [⬇️ Download](https://github.com/popcorn2d/ajazz-deck-releases/releases/latest)
 
@@ -27,7 +28,7 @@
 The stock AJAZZ software does little and looks like it's from 2010. **Ajazz Deck** turns the AKP03E into a small living panel: 3D dice tumble on the keys, fish swim, a fireplace crackles, flip clocks turn, and the “mic” key mutes you in Discord. No drivers, a few megabytes, and it lives quietly in the tray.
 
 <p align="center">
-  <img src="docs/hero.png" width="860" alt="The app window: the deck drawn like the real one, key settings on the right">
+  <img src="docs/en/main.png" width="860" alt="The app window: the deck drawn like the real one, key settings on the right">
 </p>
 
 ## ✨ Features
@@ -44,6 +45,7 @@ The stock AJAZZ software does little and looks like it's from 2010. **Ajazz Deck
 | 🫥 **Lives in the tray** | Closing hides the window, animations keep running, optional autostart |
 | 💬 **Discord in a minute** | A three-step setup wizard: no keys to type by hand |
 | 🧩 **Suggest plugins** | Top-tier supporters send plugin ideas right from the app and get an answer |
+| 🌍 **English, Russian, Serbian and Chinese UI** | The language follows your system and can be changed in Settings |
 
 ## ✦ Free and Plus
 
@@ -59,6 +61,13 @@ The app is free to download. Some features unlock with **Ajazz Deck Plus**, a me
 | Discord controls | 🔒 | ✅ |
 | Claude Code and Codex meters | 🔒 | ✅ |
 | Suggest your own plugins (top tier) | — | ✅ |
+
+## 📸 Screenshots
+
+| | |
+|---|---|
+| <img src="docs/en/settings.png" alt="Plus membership"> | <img src="docs/en/plus.png" alt="Unlocking"> |
+| <img src="docs/en/discord.png" alt="Discord in three steps"> | <img src="docs/en/ideas.png" alt="Suggest a plugin"> |
 
 ## 📦 Download
 
@@ -82,7 +91,7 @@ Supported: AJAZZ AKP03E (VID `0x0300`, PID `0x1002`) and AKP03E rev. 2 (PID `0x3
 ## 🧩 Plugins
 
 <p align="center">
-  <img src="docs/gallery.png" width="860" alt="Plugin gallery with search and categories">
+  <img src="docs/en/gallery.png" width="860" alt="Plugin gallery with search and categories">
 </p>
 
 |   |   |
@@ -103,6 +112,7 @@ Supported: AJAZZ AKP03E (VID `0x0300`, PID `0x1002`) and AKP03E rev. 2 (PID `0x3
 - [x] Plus membership via Boosty and Ko-fi
 - [x] Discord setup wizard
 - [x] Plugin ideas from the app
+- [x] UI in English, Russian, Serbian and Chinese
 - [ ] macOS builds in every release
 - [ ] Several pages / profiles and a page-switch key
 - [ ] Volume, microphone and Now Playing on Windows
