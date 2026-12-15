@@ -4,7 +4,7 @@
 
 **Živi softver za AJAZZ AKP03E stream deck na macOS-u i Windows-u**
 
-61 animirani dodatak za ekrane, 15 podešavanja za točkiće, Discord, automatsko ažuriranje i interfejs koji izgleda kao pravi uređaj. Besplatno.
+63 animirana dodatka za ekrane, 15 podešavanja za točkiće, Discord, automatsko ažuriranje i interfejs koji izgleda kao pravi uređaj. Besplatno preuzimanje, dodatne mogućnosti uz Plus.
 
 [![Preuzmi](https://img.shields.io/github/v/release/popcorn2d/ajazz-deck-releases?style=for-the-badge&label=verzija&color=ff7a45)](https://github.com/popcorn2d/ajazz-deck-releases/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/popcorn2d/ajazz-deck-releases/total?style=for-the-badge&color=4c9a6a)](https://github.com/popcorn2d/ajazz-deck-releases/releases)
@@ -34,7 +34,7 @@ Zvanični AJAZZ program ume malo i izgleda kao da je iz 2010. **Ajazz Deck** pre
 
 |   |   |
 |---|---|
-| 🎲 **Živi ekrani** | 61 dodatak sa glatkom animacijom do 20 fps: 3D kockice, akvarijum, mačka, kamin, lava lampa, matrica, preklopni sat |
+| 🎲 **Živi ekrani** | 63 dodatka sa glatkom animacijom do 20 fps: 3D kockice, akvarijum, mačka, kamin, lava lampa, matrica, preklopni sat |
 | 🖼️ **Galerija sa pregledom** | Dodaci se biraju iz galerije sa pretragom i kategorijama, pregled oživi kad pređeš mišem |
 | 🎧 **Discord** | Isključivanje mikrofona i zvuka, izlazak iz glasovnog kanala i tasteri za soundboard |
 | 🤖 **AI limiti** | Claude Code i Codex: potrošnja limita za 5 sati i nedelju, vreme do resetovanja, tokeni |
@@ -42,6 +42,23 @@ Zvanični AJAZZ program ume malo i izgleda kao da je iz 2010. **Ajazz Deck** pre
 | ⌨️ **Akcije** | Prečice, unos teksta, linkovi, pokretanje aplikacija, komande terminala, medijski tasteri |
 | 🔄 **Automatsko ažuriranje** | Nove verzije stižu iz ovog repozitorijuma i instaliraju se jednim klikom |
 | 🫥 **Živi u traci sistema** | Zatvaranje sakriva prozor, animacije nastavljaju, može automatsko pokretanje |
+| 💬 **Discord za minut** | Čarobnjak u tri koraka, bez ručnog unosa ključeva |
+| 🧩 **Tvoji dodaci** | Pretplatnici najvišeg nivoa predlažu dodatke direktno iz programa i dobijaju odgovor |
+
+## ✦ Besplatno i Plus
+
+Program se preuzima besplatno. Deo mogućnosti otključava **Ajazz Deck Plus**, pretplata na [Boosty](https://boosty.to/popcorn2d) ili [Ko-fi](https://ko-fi.com/popcorn2d). Aktivira se u **Podešavanja → Ajazz Deck Plus** pomoću emaila kojim si se pretplatio. Jedna pretplata radi na dva računara i sama se produžava.
+
+|  | Besplatno | Plus |
+|---|:---:|:---:|
+| Tvoja slika i natpis na tasteru | ✅ | ✅ |
+| Akcije na tasterima i točkićima: prečice, tekst, linkovi, aplikacije, komande, mediji | ✅ | ✅ |
+| Automatsko ažuriranje, traka sistema, automatsko pokretanje | ✅ | ✅ |
+| 63 dodatka za ekrane | 🔒 | ✅ |
+| 15 podešavanja za točkiće | 🔒 | ✅ |
+| Upravljanje Discordom | 🔒 | ✅ |
+| Brojači za Claude Code i Codex | 🔒 | ✅ |
+| Predloži svoj dodatak (najviši nivo) | — | ✅ |
 
 ## 📦 Preuzimanje
 
@@ -76,10 +93,26 @@ Podržani su AJAZZ AKP03E (VID `0x0300`, PID `0x1002`) i AKP03E rev. 2 (PID `0x3
 | **📊 Sistem** | CPU, memorija, disk, mreža, vreme rada, najzahtevniji proces, baterija |
 | **🌍 Internet** | vremenska prognoza, izlazak i zalazak sunca, kvalitet vazduha, kursevi valuta i kripta, dostupnost sajta, spoljna IP adresa |
 | **🌌 Čuvari ekrana** | kamin, lava lampa, matrica, zvezde, DVD, „Igra života”, plazma |
+| **🎵 Zvuk i mediji** | jačina zvuka sistema, „Sada svira” (Spotify, Music), mikrofon, metronom |
+| **🎧 Discord** | mikrofon, zvuk, izlazak iz glasovnog kanala, soundboard |
+| **🤖 AI** | Claude Code i Codex: limiti za 5 sati i nedelju, vreme do resetovanja, tokeni |
+
+## 🗺️ Planovi
+
+- [x] Javna izdanja sa automatskim ažuriranjem
+- [x] Plus pretplata preko Boosty i Ko-fi
+- [x] Čarobnjak za povezivanje Discorda
+- [x] Ideje za dodatke iz programa
+- [ ] macOS verzije u svakom izdanju
+- [ ] Više stranica i profila, taster za promenu stranice
+- [ ] Jačina zvuka, mikrofon i „Sada svira” na Windows-u
+- [ ] Profili prema aktivnoj aplikaciji
+- [ ] Osvetljenje točkića na modelima sa LED
+- [ ] Podrška za druge AJAZZ modele
 
 ## ☕ Podrži projekat
 
-Ajazz Deck je besplatan i pravi se u slobodno vreme. Ako ti je koristan, možeš autoru da časiš kafu: to pomaže da izlaze novi dodaci i podrška za druge AJAZZ modele. Isti linkovi su i u programu: **Podešavanja → Podrži projekat**.
+Ajazz Deck se pravi u slobodno vreme. Plus pretplata ili jednokratna donacija pomažu da izlaze novi dodaci i podrška za druge AJAZZ modele. Isti linkovi su i u programu: **Podešavanja → Podrži projekat**.
 
 <p align="center">
   <a href="https://ko-fi.com/popcorn2d"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>

@@ -4,7 +4,7 @@
 
 **适用于 macOS 和 Windows 的 AJAZZ AKP03E 流媒体控制台软件**
 
-61 个动画按键插件、15 种旋钮预设、Discord 控制、自动更新，界面和真实设备一模一样。完全免费。
+63 个动画按键插件、15 种旋钮预设、Discord 控制、自动更新，界面和真实设备一模一样。免费下载，Plus 解锁更多功能。
 
 [![下载](https://img.shields.io/github/v/release/popcorn2d/ajazz-deck-releases?style=for-the-badge&label=版本&color=ff7a45)](https://github.com/popcorn2d/ajazz-deck-releases/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/popcorn2d/ajazz-deck-releases/total?style=for-the-badge&color=4c9a6a)](https://github.com/popcorn2d/ajazz-deck-releases/releases)
@@ -34,7 +34,7 @@ AJAZZ 官方软件功能有限，界面也很陈旧。**Ajazz Deck** 让 AKP03E 
 
 |   |   |
 |---|---|
-| 🎲 **动态屏幕** | 61 个插件，最高 20 帧的流畅动画：3D 骰子、水族箱、小猫、壁炉、熔岩灯、代码雨、翻页时钟 |
+| 🎲 **动态屏幕** | 63 个插件，最高 20 帧的流畅动画：3D 骰子、水族箱、小猫、壁炉、熔岩灯、代码雨、翻页时钟 |
 | 🖼️ **带预览的插件库** | 在可搜索、分类的插件库中挑选插件，鼠标悬停时预览会动起来 |
 | 🎧 **Discord** | 麦克风静音、关闭声音、退出语音频道，以及带图标的音效板按键 |
 | 🤖 **AI 额度** | Claude Code 和 Codex：5 小时与每周额度用量、重置倒计时、Token 数 |
@@ -42,6 +42,23 @@ AJAZZ 官方软件功能有限，界面也很陈旧。**Ajazz Deck** 让 AKP03E 
 | ⌨️ **动作** | 快捷键、输入文字、打开链接、启动应用、终端命令、媒体键 |
 | 🔄 **自动更新** | 新版本从本仓库自动获取，一键安装 |
 | 🫥 **托盘常驻** | 关闭窗口后继续在托盘运行，动画不停，可开机自启 |
+| 💬 **一分钟连接 Discord** | 三步向导，无需手动输入密钥 |
+| 🧩 **提议插件** | 最高档支持者可以直接在程序里提交插件点子并收到回复 |
+
+## ✦ 免费版与 Plus
+
+程序可以免费下载。部分功能需要 **Ajazz Deck Plus**，即在 [Boosty](https://boosty.to/popcorn2d) 或 [Ko-fi](https://ko-fi.com/popcorn2d) 上的订阅。在 **设置 → Ajazz Deck Plus** 中输入订阅时使用的邮箱即可激活。一份订阅可用于两台电脑，并会自动续期。
+
+|  | 免费 | Plus |
+|---|:---:|:---:|
+| 按键上的自定义图片和文字 | ✅ | ✅ |
+| 按键和旋钮动作：快捷键、文字、链接、应用、命令、媒体键 | ✅ | ✅ |
+| 自动更新、托盘、开机自启 | ✅ | ✅ |
+| 63 个屏幕插件 | 🔒 | ✅ |
+| 15 种旋钮预设 | 🔒 | ✅ |
+| Discord 控制 | 🔒 | ✅ |
+| Claude Code 与 Codex 用量 | 🔒 | ✅ |
+| 提议自己的插件（最高档） | — | ✅ |
 
 ## 📦 下载
 
@@ -76,10 +93,26 @@ AJAZZ 官方软件功能有限，界面也很陈旧。**Ajazz Deck** 让 AKP03E 
 | **📊 系统** | CPU、内存、磁盘、网络、运行时间、占用最高的进程、电池 |
 | **🌍 网络** | 天气、日出日落、空气质量、汇率与加密货币、网站状态、外网 IP |
 | **🌌 屏保** | 壁炉、熔岩灯、代码雨、星空、DVD、生命游戏、等离子 |
+| **🎵 音频与媒体** | 系统音量、正在播放（Spotify、音乐）、麦克风、节拍器 |
+| **🎧 Discord** | 麦克风、关闭声音、退出语音、音效板 |
+| **🤖 AI** | Claude Code 与 Codex：5 小时和每周额度、重置倒计时、Token |
+
+## 🗺️ 路线图
+
+- [x] 公开发布并支持自动更新
+- [x] 通过 Boosty 和 Ko-fi 订阅 Plus
+- [x] Discord 连接向导
+- [x] 在程序内提交插件点子
+- [ ] 每个版本都提供 macOS 构建
+- [ ] 多页面与配置文件，以及翻页按键
+- [ ] Windows 上的音量、麦克风和正在播放
+- [ ] 根据当前应用自动切换配置
+- [ ] 带 LED 型号的旋钮灯光
+- [ ] 支持更多 AJAZZ 型号
 
 ## ☕ 支持项目
 
-Ajazz Deck 免费，由作者利用业余时间开发。如果它对你有用，可以请作者喝杯咖啡：这能帮助推出更多插件并支持更多 AJAZZ 型号。程序里也有同样的链接：**设置 → 支持项目**。
+Ajazz Deck 由作者利用业余时间开发。订阅 Plus 或一次性打赏都能帮助推出更多插件并支持更多 AJAZZ 型号。程序里也有同样的链接：**设置 → 支持项目**。
 
 <p align="center">
   <a href="https://ko-fi.com/popcorn2d"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>

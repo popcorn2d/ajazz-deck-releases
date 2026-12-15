@@ -4,7 +4,7 @@
 
 **Live software for the AJAZZ AKP03E stream deck on macOS and Windows**
 
-61 animated key plugins, 15 knob presets, Discord control, auto-updates and a UI that looks like the real device. Free.
+63 animated key plugins, 15 knob presets, Discord control, auto-updates and a UI that looks like the real device. Free to download, extras with Plus.
 
 [![Download](https://img.shields.io/github/v/release/popcorn2d/ajazz-deck-releases?style=for-the-badge&label=version&color=ff7a45)](https://github.com/popcorn2d/ajazz-deck-releases/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/popcorn2d/ajazz-deck-releases/total?style=for-the-badge&color=4c9a6a)](https://github.com/popcorn2d/ajazz-deck-releases/releases)
@@ -34,7 +34,7 @@ The stock AJAZZ software does little and looks like it's from 2010. **Ajazz Deck
 
 |   |   |
 |---|---|
-| 🎲 **Living screens** | 61 plugins with smooth animation up to 20 fps: 3D dice, aquarium, cat, fireplace, lava lamp, matrix, flip clocks |
+| 🎲 **Living screens** | 63 plugins with smooth animation up to 20 fps: 3D dice, aquarium, cat, fireplace, lava lamp, matrix, flip clocks |
 | 🖼️ **Gallery with previews** | Pick plugins from a searchable gallery; previews come alive when you hover |
 | 🎧 **Discord** | Mic mute, deafen, leave voice and soundboard keys with the sound's icon |
 | 🤖 **AI limits** | Claude Code and Codex usage: 5-hour and weekly limits, time to reset, tokens |
@@ -42,6 +42,23 @@ The stock AJAZZ software does little and looks like it's from 2010. **Ajazz Deck
 | ⌨️ **Actions** | Hotkeys, typing text, links, launching apps, terminal commands, media keys |
 | 🔄 **Auto-update** | New versions arrive from this repo and install with one click |
 | 🫥 **Lives in the tray** | Closing hides the window, animations keep running, optional autostart |
+| 💬 **Discord in a minute** | A three-step setup wizard: no keys to type by hand |
+| 🧩 **Suggest plugins** | Top-tier supporters send plugin ideas right from the app and get an answer |
+
+## ✦ Free and Plus
+
+The app is free to download. Some features unlock with **Ajazz Deck Plus**, a membership on [Boosty](https://boosty.to/popcorn2d) or [Ko-fi](https://ko-fi.com/popcorn2d). Activate it in **Settings → Ajazz Deck Plus** with the email you subscribed with; one membership covers two computers and renews by itself.
+
+|  | Free | Plus |
+|---|:---:|:---:|
+| Your own picture and label on keys | ✅ | ✅ |
+| Key and knob actions: hotkeys, text, links, apps, commands, media | ✅ | ✅ |
+| Auto-update, tray, autostart | ✅ | ✅ |
+| 63 screen plugins | 🔒 | ✅ |
+| 15 knob presets | 🔒 | ✅ |
+| Discord controls | 🔒 | ✅ |
+| Claude Code and Codex meters | 🔒 | ✅ |
+| Suggest your own plugins (top tier) | — | ✅ |
 
 ## 📦 Download
 
@@ -76,10 +93,26 @@ Supported: AJAZZ AKP03E (VID `0x0300`, PID `0x1002`) and AKP03E rev. 2 (PID `0x3
 | **📊 System** | CPU, memory, disk, network, uptime, top process, battery |
 | **🌍 Internet** | weather, sunrise and sunset, air quality, currency and crypto rates, site status, external IP |
 | **🌌 Screensavers** | fireplace, lava lamp, matrix, stars, DVD, Game of Life, plasma |
+| **🎵 Audio and media** | system volume, Now Playing (Spotify, Music), microphone, metronome |
+| **🎧 Discord** | mic, deafen, leave voice, soundboard |
+| **🤖 AI** | Claude Code and Codex: 5-hour and weekly limits, time to reset, tokens |
+
+## 🗺️ Roadmap
+
+- [x] Public releases with auto-update
+- [x] Plus membership via Boosty and Ko-fi
+- [x] Discord setup wizard
+- [x] Plugin ideas from the app
+- [ ] macOS builds in every release
+- [ ] Several pages / profiles and a page-switch key
+- [ ] Volume, microphone and Now Playing on Windows
+- [ ] Profiles that follow the active app
+- [ ] Knob backlight on LED models
+- [ ] Support for more AJAZZ models
 
 ## ☕ Support the project
 
-Ajazz Deck is free and made in spare time. If it's useful to you, you can buy the author a coffee: it helps ship new plugins and support for more AJAZZ models. The same links are in the app under **Settings → Support the project**.
+Ajazz Deck is made in spare time. A Plus membership or a one-off coffee helps ship new plugins and support for more AJAZZ models. The same links are in the app under **Settings → Support the project**.
 
 <p align="center">
   <a href="https://ko-fi.com/popcorn2d"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
