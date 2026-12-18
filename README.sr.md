@@ -10,8 +10,8 @@
 
 [![Preuzmi](https://img.shields.io/github/v/release/popcorn2d/ajazz-deck-releases?style=for-the-badge&label=verzija&color=ff7a45)](https://github.com/popcorn2d/ajazz-deck-releases/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/popcorn2d/ajazz-deck-releases/total?style=for-the-badge&color=4c9a6a)](https://github.com/popcorn2d/ajazz-deck-releases/releases)
-[![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/popcorn2d/ajazz-deck-releases/releases/latest)
-[![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/popcorn2d/ajazz-deck-releases/releases/latest)
+[![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](#download)
+[![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](#download)
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/popcorn2d)
 [![Boosty](https://img.shields.io/badge/Boosty-F15F2C?style=for-the-badge&logo=boosty&logoColor=white)](https://boosty.to/popcorn2d)
@@ -71,13 +71,17 @@ Program se preuzima besplatno. Deo mogućnosti otključava **Ajazz Deck Plus**, 
 
 ## 📦 Preuzimanje
 
-| Sistem | Fajl |
-|---|---|
-| Windows 10/11 | `…_windows-x86_64-setup.exe` (preporučeno) ili `.msi` |
-| macOS (Apple Silicon) | `…_darwin-aarch64.dmg` |
-| macOS (Intel) | `…_darwin-x86_64.dmg` |
+<a name="download"></a>
 
-Svi fajlovi su na stranici [poslednjeg izdanja](https://github.com/popcorn2d/ajazz-deck-releases/releases/latest). Verzije za macOS stižu nešto kasnije od Windows verzija.
+<p align="center">
+  <a href="https://github.com/popcorn2d/ajazz-deck-releases/releases/latest/download/AjazzDeck-Windows-x64-Setup.exe"><img src="docs/cards/sr/windows.svg" width="300" alt="Windows: instalacija"></a>
+  <a href="https://github.com/popcorn2d/ajazz-deck-releases/releases/latest/download/AjazzDeck-macOS-AppleSilicon.dmg"><img src="docs/cards/sr/macos-arm.svg" width="300" alt="macOS na Apple Silicon"></a>
+  <a href="https://github.com/popcorn2d/ajazz-deck-releases/releases/latest/download/AjazzDeck-macOS-Intel.dmg"><img src="docs/cards/sr/macos-intel.svg" width="300" alt="macOS na Intel"></a>
+</p>
+
+Treba vam MSI paket za Windows? [AjazzDeck-Windows-x64.msi](https://github.com/popcorn2d/ajazz-deck-releases/releases/latest/download/AjazzDeck-Windows-x64.msi). Starije verzije su na stranici [izdanja](https://github.com/popcorn2d/ajazz-deck-releases/releases).
+
+Ne znate koji Mac imate? Meni Apple → „About This Mac”: „Chip Apple M…” znači Apple Silicon, „Processor Intel” znači Intel.
 
 ## 🚀 Kako početi
 

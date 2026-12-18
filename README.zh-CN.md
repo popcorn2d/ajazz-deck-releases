@@ -10,8 +10,8 @@
 
 [![下载](https://img.shields.io/github/v/release/popcorn2d/ajazz-deck-releases?style=for-the-badge&label=版本&color=ff7a45)](https://github.com/popcorn2d/ajazz-deck-releases/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/popcorn2d/ajazz-deck-releases/total?style=for-the-badge&color=4c9a6a)](https://github.com/popcorn2d/ajazz-deck-releases/releases)
-[![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/popcorn2d/ajazz-deck-releases/releases/latest)
-[![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/popcorn2d/ajazz-deck-releases/releases/latest)
+[![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](#download)
+[![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](#download)
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/popcorn2d)
 [![Boosty](https://img.shields.io/badge/Boosty-F15F2C?style=for-the-badge&logo=boosty&logoColor=white)](https://boosty.to/popcorn2d)
@@ -71,13 +71,17 @@ AJAZZ 官方软件功能有限，界面也很陈旧。**Ajazz Deck** 让 AKP03E 
 
 ## 📦 下载
 
-| 系统 | 文件 |
-|---|---|
-| Windows 10/11 | `…_windows-x86_64-setup.exe`（推荐）或 `.msi` |
-| macOS（Apple 芯片） | `…_darwin-aarch64.dmg` |
-| macOS（Intel） | `…_darwin-x86_64.dmg` |
+<a name="download"></a>
 
-所有文件都在[最新版本](https://github.com/popcorn2d/ajazz-deck-releases/releases/latest)页面。macOS 版本会比 Windows 版本稍晚发布。
+<p align="center">
+  <a href="https://github.com/popcorn2d/ajazz-deck-releases/releases/latest/download/AjazzDeck-Windows-x64-Setup.exe"><img src="docs/cards/zh/windows.svg" width="300" alt="Windows 安装程序"></a>
+  <a href="https://github.com/popcorn2d/ajazz-deck-releases/releases/latest/download/AjazzDeck-macOS-AppleSilicon.dmg"><img src="docs/cards/zh/macos-arm.svg" width="300" alt="Apple 芯片 Mac 版"></a>
+  <a href="https://github.com/popcorn2d/ajazz-deck-releases/releases/latest/download/AjazzDeck-macOS-Intel.dmg"><img src="docs/cards/zh/macos-intel.svg" width="300" alt="Intel Mac 版"></a>
+</p>
+
+需要 Windows 的 MSI 安装包？[AjazzDeck-Windows-x64.msi](https://github.com/popcorn2d/ajazz-deck-releases/releases/latest/download/AjazzDeck-Windows-x64.msi)。旧版本请见[发布](https://github.com/popcorn2d/ajazz-deck-releases/releases)页面。
+
+不确定自己的 Mac 类型？点击苹果菜单 →“关于本机”：显示“芯片 Apple M…”即为 Apple 芯片，显示“处理器 Intel”即为 Intel。
 
 ## 🚀 快速开始
 

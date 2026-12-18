@@ -10,8 +10,8 @@
 
 [![Скачать](https://img.shields.io/github/v/release/popcorn2d/ajazz-deck-releases?style=for-the-badge&label=версия&color=ff7a45)](https://github.com/popcorn2d/ajazz-deck-releases/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/popcorn2d/ajazz-deck-releases/total?style=for-the-badge&color=4c9a6a)](https://github.com/popcorn2d/ajazz-deck-releases/releases)
-[![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/popcorn2d/ajazz-deck-releases/releases/latest)
-[![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/popcorn2d/ajazz-deck-releases/releases/latest)
+[![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](#download)
+[![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](#download)
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/popcorn2d)
 [![Boosty](https://img.shields.io/badge/Boosty-F15F2C?style=for-the-badge&logo=boosty&logoColor=white)](https://boosty.to/popcorn2d)
@@ -71,13 +71,17 @@
 
 ## 📦 Скачать
 
-| Система | Файл |
-|---|---|
-| Windows 10/11 | `…_windows-x86_64-setup.exe` (рекомендуется) или `.msi` |
-| macOS (Apple Silicon) | `…_darwin-aarch64.dmg` |
-| macOS (Intel) | `…_darwin-x86_64.dmg` |
+<a name="download"></a>
 
-Все файлы на странице [последнего релиза](https://github.com/popcorn2d/ajazz-deck-releases/releases/latest). Сборки для macOS появляются чуть позже, чем для Windows.
+<p align="center">
+  <a href="https://github.com/popcorn2d/ajazz-deck-releases/releases/latest/download/AjazzDeck-Windows-x64-Setup.exe"><img src="docs/cards/ru/windows.svg" width="300" alt="Windows: установщик"></a>
+  <a href="https://github.com/popcorn2d/ajazz-deck-releases/releases/latest/download/AjazzDeck-macOS-AppleSilicon.dmg"><img src="docs/cards/ru/macos-arm.svg" width="300" alt="macOS на Apple Silicon"></a>
+  <a href="https://github.com/popcorn2d/ajazz-deck-releases/releases/latest/download/AjazzDeck-macOS-Intel.dmg"><img src="docs/cards/ru/macos-intel.svg" width="300" alt="macOS на Intel"></a>
+</p>
+
+Нужен MSI-пакет для Windows? [AjazzDeck-Windows-x64.msi](https://github.com/popcorn2d/ajazz-deck-releases/releases/latest/download/AjazzDeck-Windows-x64.msi). Старые версии на странице [релизов](https://github.com/popcorn2d/ajazz-deck-releases/releases).
+
+Не знаете, какой у вас Mac? Меню Apple → «Об этом Mac»: «Чип Apple M…» значит Apple Silicon, «Процессор Intel» значит Intel.
 
 ## 🚀 Как начать
 
